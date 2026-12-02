@@ -165,3 +165,17 @@ GitHub: [anushkaj2004](https://github.com/anushkaj2004)
 ---
 
 *RateBridge – Discover. Rate. Trust.*
+
+## Screenshots
+
+### Login Page
+![RateBridge Login Page](screenshots/login.png)
+
+### Admin Dashboard
+![Admin Dashboard](screenshots/admin-dashboard.png)
+
+### Normal User Dashboard
+![Normal User Dashboard](screenshots/user-dashboard.png)
+
+### Store Owner Dashboard
+![Store Owner Dashboard](screenshots/owner-dashboard.png)
